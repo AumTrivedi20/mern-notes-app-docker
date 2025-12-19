@@ -1,0 +1,9 @@
+# this are file which should 
+# be ignore in Docker cantaner 
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+Dockerfile
+.dockerignore
